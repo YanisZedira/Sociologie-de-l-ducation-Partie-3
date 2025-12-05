@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sociologie de l'éducation — Préparation Examen CM (Partie 3)</title>
+<meta name="description" content="Préparation complète à l'examen de sociologie de l'éducation — Questions corrigées et méthodologie" />
+<style>
+  :root{
+    --bg:#0b1020;
+    --surface:#0f172a;
+    --panel:#111b33;
+    --text:#e6eaf2;
+    --muted:#a3adc2;
+    --link:#7aa2ff;
+    --accent:#f472b6;
+    --accent-2:#a78bfa;
+    --warn:#fbbf24;
+    --ok:#34d399;
+    --danger:#fb7185;
+    --chip:#17233e;
+    --border:#1d2a44;
+    --shadow: 0 10px 28px rgba(0,0,0,.35);
+    --radius:16px; --r-sm:12px;
+  }
+  [data-theme="light"]{
+    --bg:#f7fafc;
+    --surface:#ffffff;
+    --panel:#ffffff;
+    --text:#0f172a;
+    --muted:#475569;
+    --link:#2563eb;
+    --accent:#db2777;
+    --accent-2:#7c3aed;
+    --warn:#f59e0b;
+    --ok:#22c55e;
+    --danger:#f43f5e;
+    --chip:#e2e8f0;
+    --border:#e5e7eb;
+    --shadow: 0 10px 28px rgba(15, 23, 42, .08);
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  html,body{margin:0; background:var(--bg); color:var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial;
+    line-height:1.65}
+  a{color:var(--link); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .container{max-width:920px; margin:28px auto 100px; padding:0 18px}
+
+  header.hero{
+    background:linear-gradient(140deg, rgba(244,114,182,.15), rgba(167,139,250,.1));
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:28px;
+    box-shadow:var(--shadow);
+    text-align:center;
+  }
+
+  .hero h1{margin:0 0 8px; font-size: clamp(22px, 4vw, 32px)}
+  .hero .sub{margin:0; color:var(--muted); font-size:15px; line-height:1.5}
+  .toolbar{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; justify-content:center}
+  .btn{
+    appearance:none; border:1px solid var(--border); background:var(--surface);
+    color:var(--text); padding:10px 16px; border-radius:12px; cursor:pointer;
+    font-weight:700; box-shadow:var(--shadow); transition:.18s transform;
+    user-select:none; font-size:14px;
+  }
+  .btn:hover{transform: translateY(-1px)}
+  .btn:active{transform: translateY(0)}
+  .btn.primary{background:var(--link); color:#fff; border-color:transparent}
+  .btn.success{background:var(--ok); color:#00140a; border-color:transparent}
+  .btn.warn{background:var(--warn); color:#1b1200; border-color:transparent}
+  .btn.danger-btn{background:var(--danger); color:#fff; border-color:transparent}
+  .btn.ghost{background:transparent}
+
+  .card{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius);
+    padding:24px; box-shadow:var(--shadow); margin-top:22px; position:relative;}
+  .card h2{margin:0 0 16px; font-size: clamp(18px, 3vw, 24px); color:var(--accent)}
+  .card h3{color:var(--accent-2); margin-top: 1.5rem; margin-bottom:0.5rem}
+  .card h4{color:var(--link); margin-top: 1.2rem; margin-bottom: 0.5rem; font-size:16px}
+
+  .callout{border-left:6px solid var(--accent); background:linear-gradient(90deg, rgba(244,114,182,.14), transparent);
+    padding:14px 16px; border-radius: var(--r-sm); margin:14px 0}
+  .callout.ex{border-left-color:var(--accent-2); background:linear-gradient(90deg, rgba(167,139,250,.14), transparent)}
+  .callout.points{border-left-color:#60a5fa; background:linear-gradient(90deg, rgba(96,165,250,.14), transparent)}
+  .callout.warn-box{border-left-color:var(--warn); background:linear-gradient(90deg, rgba(251,191,36,.14), transparent)}
+  .callout.ok{border-left-color:var(--ok); background:linear-gradient(90deg, rgba(52,211,153,.14), transparent)}
+  .callout.danger{border-left-color:var(--danger); background:linear-gradient(90deg, rgba(251,113,133,.14), transparent)}
+
+  mark{background:linear-gradient(180deg, rgba(250,204,21,.36), rgba(250,204,21,.18)); border-radius:4px; padding:0 .2em}
+  ul,ol{margin-top:8px; padding-left:24px}
+  li{margin-bottom:6px}
+  .muted{color:var(--muted)}
+  blockquote{border-left:3px solid var(--accent-2); margin:14px 0; padding:10px 16px; background:rgba(167,139,250,.08); border-radius:0 8px 8px 0; font-style:italic;}
+
+  .toc{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+  .toc a{padding:10px 14px; border:1px solid var(--border); border-radius:12px; background:var(--surface); color:var(--link); font-weight:700; font-size:13px; transition:.15s}
+  .toc a:hover{background:var(--link); color:#fff; text-decoration:none}
+
+  .time-box{display:grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap:12px; margin:16px 0}
+  .time-item{background:var(--chip); border:1px solid var(--border); border-radius:12px; padding:16px; text-align:center}
+  .time-item .num{font-size:28px; font-weight:800; color:var(--accent)}
+  .time-item .label{font-size:13px; color:var(--muted); margin-top:4px}
+
+  .question-card{border:2px solid var(--accent); background:linear-gradient(135deg, rgba(244,114,182,.05), rgba(167,139,250,.05))}
+  .question-title{font-size:18px; font-weight:800; color:var(--text); margin-bottom:16px; padding:12px 16px; background:rgba(244,114,182,.1); border-radius:10px; display:flex; align-items:center; gap:10px}
+  .question-title .emoji{font-size:24px}
+
+  .copybar{position:absolute; top:12px; right:12px}
+
+  .auteur{background:var(--chip); padding:3px 10px; border-radius:20px; font-size:13px; font-weight:600; color:var(--accent-2); white-space:nowrap}
+
+  table.data{width:100%; border-collapse:collapse; font-size:14px; margin:14px 0;}
+  table.data th, table.data td{padding:10px 8px; border:1px solid var(--border); text-align:left;}
+  table.data th{background:var(--chip); font-weight:700;}
+  table.data tr:nth-child(even){background:rgba(122,162,255,.03);}
+
+  .plan-box{background:var(--surface); border:2px dashed var(--border); border-radius:12px; padding:16px; margin:16px 0}
+  .plan-box h4{margin-top:0; color:var(--ok)}
+
+  .compare-grid{display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:16px; margin:16px 0}
+  .compare-card{background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px}
+  .compare-card h4{margin-top:0; margin-bottom:12px}
+
+  @media print{
+    .toolbar, .copybar, .toc{display:none !important}
+    body{background:#fff; color:#000}
+    .card{break-inside: avoid; border-color:#ddd; box-shadow:none}
+    .callout{break-inside:avoid}
+  }
+</style>
+</head>
+<body data-theme="dark">
+<div class="container">
+  <header class="hero">
+    <h1>📚 Sociologie de l'Éducation — Partie 3</h1>
+    <p class="sub">Préparation complète à l'examen — Questions corrigées & Méthodologie<br>
+    <strong>3 questions proposées, 2 à traiter • 1h30 d'épreuve</strong></p>
+    <div class="toolbar">
+      <button class="btn" id="toggleTheme">🌗 Mode clair/sombre</button>
+      <button class="btn warn" id="btnPrint">🖨️ Imprimer / PDF</button>
+    </div>
+  </header>
+
+  <!-- SOMMAIRE -->
+  <div class="card">
+    <h2>📋 Sommaire</h2>
+    <div class="toc">
+      <a href="#methodo">📝 Méthodologie</a>
+      <a href="#q1">❓ Q1 : Styles éducatifs parentaux</a>
+      <a href="#q2">❓ Q2 : Contenus et dispositions transmis</a>
+      <a href="#q3">❓ Q3 : Théories de la socialisation scolaire</a>
+      <a href="#q4">❓ Q4 : Rapport à l'école selon le niveau</a>
+      <a href="#fiches">📇 Fiches de révision</a>
+    </div>
+  </div>
+
+  <!-- MÉTHODOLOGIE -->
+  <section class="card" id="methodo">
+    <h2>📝 Méthodologie & Conseils pour réussir</h2>
+    
+    <div class="callout ok">
+      <p><strong>🎯 Rappel du format de l'examen :</strong></p>
+      <ul>
+        <li><strong>3 questions</strong> proposées, <strong>2 à choisir</strong></li>
+        <li><strong>1h30</strong> pour l'ensemble</li>
+        <li>Environ <strong>45 minutes par question</strong></li>
+      </ul>
+    </div>
+
+    <h3>⏱️ Gestion du temps recommandée</h3>
+    
+    <div class="time-box">
+      <div class="time-item">
+        <div class="num">15</div>
+        <div class="label">min. brouillon</div>
+      </div>
+      <div class="time-item">
+        <div class="num">30</div>
+        <div class="label">min. rédaction</div>
+      </div>
+      <div class="time-item">
+        <div class="num">×2</div>
+        <div class="label">questions</div>
+      </div>
+      <div class="time-item">
+        <div class="num">90</div>
+        <div class="label">min. total</div>
+      </div>
+    </div>
+
+    <h3>📐 Structure attendue de chaque réponse</h3>
+
+    <div class="callout points">
+      <p><strong>1️⃣ Paragraphe introductif :</strong></p>
+      <ul>
+        <li>Introduire le sujet et son contexte</li>
+        <li>Reprendre la question posée (pas besoin de problématique différente)</li>
+        <li>Annoncer les grandes parties du développement</li>
+      </ul>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>2️⃣ Paragraphes de développement :</strong></p>
+      <ul>
+        <li><mark>Concepts/idées/notions</mark> centrales vues en cours</li>
+        <li><mark>Auteurs·rices cité·es avec la date</mark> (ex: Bourdieu, 1979)</li>
+        <li><mark>Exemples concrets</mark> (statistiques, études, données empiriques)</li>
+      </ul>
+    </div>
+
+    <div class="callout warn-box">
+      <p><strong>3️⃣ Paragraphe conclusif :</strong></p>
+      <ul>
+        <li>Synthèse des arguments principaux</li>
+        <li>Réponse claire à la question posée</li>
+        <li>Éventuellement : ouverture vers une question connexe</li>
+      </ul>
+    </div>
+
+    <div class="callout danger">
+      <p><strong>⚠️ Erreurs à éviter :</strong></p>
+      <ul>
+        <li>❌ Répondre sans faire de brouillon</li>
+        <li>❌ Oublier de citer des auteurs avec les dates</li>
+        <li>❌ Ne pas donner d'exemples concrets</li>
+        <li>❌ Faire du hors-sujet (ne pas répondre à la question)</li>
+        <li>❌ Négliger l'introduction ou la conclusion</li>
+        <li>❌ Passer trop de temps sur une seule question</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- QUESTION 1 -->
+  <section class="card question-card" id="q1">
+    <div class="copybar"><button class="btn ghost" onclick="copySection('#q1')">📋 Copier</button></div>
+    
+    <div class="question-title">
+      <span class="emoji">❓</span>
+      En quoi les styles éducatifs parentaux varient-ils selon la classe sociale ?
+    </div>
+
+    <div class="plan-box">
+      <h4>📋 Plan suggéré</h4>
+      <ol>
+        <li><strong>Introduction :</strong> La socialisation familiale comme lieu de différenciation sociale</li>
+        <li><strong>I.</strong> Les deux modèles éducatifs contrastés (Lareau)</li>
+        <li><strong>II.</strong> Le rapport au langage et à l'autorité selon les classes</li>
+        <li><strong>III.</strong> Les pratiques culturelles et le suivi scolaire</li>
+        <li><strong>Conclusion :</strong> Des styles éducatifs qui préparent inégalement à l'école</li>
+      </ol>
+    </div>
+
+    <h3>📝 Réponse rédigée</h3>
+
+    <div class="callout ok">
+      <p><strong>INTRODUCTION</strong></p>
+    </div>
+
+    <p>La famille constitue la première instance de socialisation de l'enfant. C'est en son sein que s'acquièrent les dispositions fondamentales, les manières de penser, de parler et d'agir qui façonneront l'individu tout au long de sa vie. Or, toutes les familles ne socialisent pas leurs enfants de la même manière. De nombreux travaux sociologiques ont mis en évidence des différences significatives dans les <mark>styles éducatifs parentaux</mark> selon l'appartenance sociale des familles. En quoi ces styles éducatifs varient-ils selon la classe sociale ? Pour répondre à cette question, nous examinerons d'abord les deux modèles éducatifs contrastés identifiés par Annette Lareau, puis nous analyserons les différences dans le rapport au langage et à l'autorité, avant d'étudier les variations dans les pratiques culturelles et le suivi scolaire.</p>
+
+    <div class="callout points">
+      <p><strong>I. LES DEUX MODÈLES ÉDUCATIFS CONTRASTÉS (LAREAU)</strong></p>
+    </div>
+
+    <p><span class="auteur">Annette Lareau (2003)</span>, sociologue américaine, a mené une enquête ethnographique approfondie auprès de familles de différents milieux sociaux. Dans son ouvrage <em>Unequal Childhoods</em>, elle distingue deux modèles éducatifs fondamentalement différents.</p>
+
+    <h4>A) L'« éducation concertée » (concerted cultivation) — Classes moyennes et supérieures</h4>
+
+    <div class="callout ex">
+      <p><strong>Caractéristiques de l'éducation concertée :</strong></p>
+      <ul>
+        <li><strong>Développement intensif des talents :</strong> Les parents organisent de nombreuses activités extrascolaires encadrées (sport, musique, arts, langues) visant à développer les compétences de l'enfant</li>
+        <li><strong>Valorisation du dialogue et de la négociation :</strong> Les parents expliquent leurs décisions, négocient avec l'enfant, l'encouragent à argumenter et à exprimer son point de vue</li>
+        <li><strong>Développement du sens critique :</strong> L'enfant est encouragé à questionner, à raisonner, à développer son esprit critique</li>
+        <li><strong>Intervention active dans les institutions :</strong> Les parents n'hésitent pas à intervenir auprès de l'école, à contester les décisions des enseignants, à défendre les intérêts de leur enfant</li>
+        <li><strong>Agenda structuré :</strong> L'emploi du temps de l'enfant est organisé, planifié, avec peu de temps « libre »</li>
+      </ul>
+    </div>
+
+    <h4>B) La « croissance naturelle » (accomplishment of natural growth) — Classes populaires</h4>
+
+    <div class="callout warn-box">
+      <p><strong>Caractéristiques de la croissance naturelle :</strong></p>
+      <ul>
+        <li><strong>Séparation nette adultes/enfants :</strong> Le monde des adultes et celui des enfants sont plus distincts ; les enfants jouent entre eux sans encadrement permanent</li>
+        <li><strong>Temps libre moins structuré :</strong> Les enfants ont davantage de temps de jeu libre avec leurs pairs (fratrie, voisinage)</li>
+        <li><strong>Valorisation de l'obéissance :</strong> Les parents attendent de l'enfant qu'il obéisse aux consignes sans nécessairement négocier ou expliquer</li>
+        <li><strong>Directives plutôt que discussions :</strong> Les parents donnent des ordres plus qu'ils n'engagent des dialogues argumentés</li>
+        <li><strong>Distance vis-à-vis des institutions :</strong> Les parents entretiennent une relation plus distante, voire méfiante, avec l'école et les autres institutions</li>
+      </ul>
+    </div>
+
+    <h4>C) Conséquences pour la réussite scolaire</h4>
+
+    <p>Lareau montre que ces deux modèles produisent des enfants aux dispositions très différentes face à l'école. L'<strong>éducation concertée</strong> développe chez l'enfant :</p>
+    <ul>
+      <li>Une <strong>aisance verbale</strong> et une capacité à argumenter</li>
+      <li>Un <strong>sentiment de légitimité</strong> (« entitlement ») face aux institutions</li>
+      <li>Une capacité à <strong>interagir avec les adultes</strong> de manière assurée</li>
+      <li>Des compétences valorisées par l'institution scolaire</li>
+    </ul>
+
+    <p>La <strong>croissance naturelle</strong> développe d'autres qualités (autonomie dans le groupe de pairs, créativité dans le jeu, solidarité fraternelle) mais ces qualités sont moins valorisées par l'école, ce qui crée un désavantage structurel.</p>
+
+    <div class="callout ex">
+      <p><strong>II. LE RAPPORT AU LANGAGE ET À L'AUTORITÉ</strong></p>
+    </div>
+
+    <h4>A) Les codes linguistiques (Bernstein)</h4>
+
+    <p><span class="auteur">Basil Bernstein (1975)</span>, sociologue britannique, a analysé les différences de pratiques langagières selon les milieux sociaux. Il distingue deux <mark>codes linguistiques</mark> :</p>
+
+    <div class="compare-grid">
+      <div class="compare-card">
+        <h4 style="color:var(--ok)">Code élaboré (classes moyennes/sup.)</h4>
+        <ul>
+          <li>Vocabulaire riche et varié</li>
+          <li>Syntaxe complexe (subordonnées)</li>
+          <li>Langage explicite et décontextualisé</li>
+          <li>Capacité d'abstraction</li>
+          <li>Argumentation développée</li>
+        </ul>
+      </div>
+      <div class="compare-card">
+        <h4 style="color:var(--warn)">Code restreint (classes populaires)</h4>
+        <ul>
+          <li>Vocabulaire plus limité</li>
+          <li>Phrases plus courtes et simples</li>
+          <li>Langage implicite et contextualisé</li>
+          <li>Référence à l'expérience concrète</li>
+          <li>Moins d'argumentation verbale</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>Le <strong>code élaboré</strong> correspond au langage valorisé par l'école. Les enfants qui le maîtrisent dès leur socialisation familiale sont donc avantagés dans le système scolaire, tandis que ceux qui n'ont été exposés qu'au code restreint doivent effectuer un travail d'adaptation linguistique supplémentaire.</p>
+
+    <h4>B) Le rapport à l'autorité</h4>
+
+    <p><span class="auteur">Melvin Kohn (1959, 1977)</span> a montré que les valeurs éducatives des parents varient selon leur position dans la structure professionnelle :</p>
+
+    <ul>
+      <li><strong>Classes moyennes et supérieures</strong> (professions à autonomie) : valorisation de l'<strong>autonomie</strong>, de la <strong>créativité</strong>, de l'<strong>initiative personnelle</strong>, de la <strong>curiosité intellectuelle</strong></li>
+      <li><strong>Classes populaires</strong> (professions d'exécution) : valorisation de l'<strong>obéissance</strong>, du <strong>respect de l'autorité</strong>, de la <strong>conformité aux règles</strong>, de la <strong>discipline</strong></li>
+    </ul>
+
+    <p>Kohn explique ces différences par les conditions de travail des parents : ceux qui exercent des métiers autonomes transmettent des valeurs d'autonomie, tandis que ceux qui sont soumis à une hiérarchie stricte transmettent des valeurs de conformité.</p>
+
+    <div class="callout warn-box">
+      <p><strong>III. LES PRATIQUES CULTURELLES ET LE SUIVI SCOLAIRE</strong></p>
+    </div>
+
+    <h4>A) Les pratiques culturelles différenciées</h4>
+
+    <p><span class="auteur">Pierre Bourdieu (1979)</span> a montré dans <em>La Distinction</em> que les pratiques culturelles sont fortement différenciées selon les classes sociales. Ces différences se transmettent aux enfants dès le plus jeune âge :</p>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Pratique</th>
+          <th>Classes supérieures</th>
+          <th>Classes populaires</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Lecture</strong></td>
+          <td>Bibliothèque fournie, lecture quotidienne, livres offerts</td>
+          <td>Moins de livres, lecture moins valorisée</td>
+        </tr>
+        <tr>
+          <td><strong>Sorties culturelles</strong></td>
+          <td>Musées, théâtre, concerts classiques</td>
+          <td>Moins fréquentes, autres lieux (fêtes foraines...)</td>
+        </tr>
+        <tr>
+          <td><strong>Activités extrascolaires</strong></td>
+          <td>Nombreuses, encadrées, visant le développement</td>
+          <td>Moins nombreuses, jeux libres entre pairs</td>
+        </tr>
+        <tr>
+          <td><strong>Rapport aux médias</strong></td>
+          <td>Télévision limitée et contrôlée, médias éducatifs</td>
+          <td>Télévision plus présente</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h4>B) Le suivi scolaire</h4>
+
+    <p>Les pratiques de suivi scolaire varient également fortement selon les milieux sociaux, comme l'ont montré <span class="auteur">Agnès van Zanten (2009)</span> et <span class="auteur">Sylvie Octobre (2004)</span> :</p>
+
+    <div class="compare-grid">
+      <div class="compare-card">
+        <h4 style="color:var(--ok)">Classes moyennes et supérieures</h4>
+        <ul>
+          <li>Suivi régulier des devoirs et des résultats</li>
+          <li>Connaissance fine du système scolaire</li>
+          <li>Stratégies de choix d'établissement</li>
+          <li>Recours au soutien scolaire privé si besoin</li>
+          <li>Contacts fréquents avec les enseignants</li>
+          <li>Anticipation des orientations</li>
+        </ul>
+      </div>
+      <div class="compare-card">
+        <h4 style="color:var(--warn)">Classes populaires</h4>
+        <ul>
+          <li>Suivi plus limité (manque de temps, de ressources)</li>
+          <li>Moindre maîtrise des codes scolaires</li>
+          <li>Délégation à l'école (« les profs savent »)</li>
+          <li>Moins de stratégies d'évitement</li>
+          <li>Contacts plus rares avec les enseignants</li>
+          <li>Orientation subie plus que choisie</li>
+        </ul>
+      </div>
+    </div>
+
+    <p><span class="auteur">Bernard Lahire (1995)</span>, dans <em>Tableaux de familles</em>, nuance toutefois ce tableau en montrant que certaines familles populaires développent des pratiques favorables à la réussite scolaire : ordre moral domestique, présence d'un « autrui significatif » valorisant l'école, pratiques d'écriture domestique.</p>
+
+    <div class="callout">
+      <p><strong>CONCLUSION</strong></p>
+    </div>
+
+    <p>En conclusion, les styles éducatifs parentaux varient considérablement selon la classe sociale. Les travaux de Lareau ont mis en évidence deux modèles contrastés : l'<strong>« éducation concertée »</strong> des classes moyennes et supérieures, centrée sur le développement intensif des compétences de l'enfant et la négociation, et la <strong>« croissance naturelle »</strong> des classes populaires, davantage fondée sur l'obéissance et le jeu libre. Ces différences se manifestent également dans le rapport au langage (codes élaboré vs restreint selon Bernstein), dans les valeurs éducatives (autonomie vs conformité selon Kohn), et dans les pratiques culturelles et de suivi scolaire. Ces variations ont des conséquences importantes sur la réussite scolaire car l'école valorise les dispositions développées par l'éducation concertée : aisance verbale, capacité d'argumentation, sentiment de légitimité face aux institutions. Les styles éducatifs participent ainsi à la <strong>reproduction des inégalités sociales</strong> par l'école.</p>
+
+    <div class="callout danger">
+      <p><strong>📚 Auteurs à retenir :</strong></p>
+      <ul>
+        <li><strong>Annette Lareau (2003)</strong> — Éducation concertée vs croissance naturelle</li>
+        <li><strong>Basil Bernstein (1975)</strong> — Code élaboré vs code restreint</li>
+        <li><strong>Melvin Kohn (1959, 1977)</strong> — Valeurs éducatives et position professionnelle</li>
+        <li><strong>Pierre Bourdieu (1979)</strong> — Capital culturel, La Distinction</li>
+        <li><strong>Bernard Lahire (1995)</strong> — Tableaux de familles, configurations familiales</li>
+        <li><strong>Agnès van Zanten (2009)</strong> — Stratégies éducatives des familles</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- QUESTION 2 -->
+  <section class="card question-card" id="q2">
+    <div class="copybar"><button class="btn ghost" onclick="copySection('#q2')">📋 Copier</button></div>
+    
+    <div class="question-title">
+      <span class="emoji">❓</span>
+      Quels types de contenus et de dispositions les parents transmettent-ils à leurs enfants ?
+    </div>
+
+    <div class="plan-box">
+      <h4>📋 Plan suggéré</h4>
+      <ol>
+        <li><strong>Introduction :</strong> La famille comme lieu de transmission</li>
+        <li><strong>I.</strong> La transmission explicite : normes, valeurs et savoirs</li>
+        <li><strong>II.</strong> La transmission implicite : habitus et dispositions incorporées</li>
+        <li><strong>III.</strong> La transmission du genre et des rapports sociaux</li>
+        <li><strong>Conclusion :</strong> Une transmission multiforme et socialement différenciée</li>
+      </ol>
+    </div>
+
+    <h3>📝 Réponse rédigée</h3>
+
+    <div class="callout ok">
+      <p><strong>INTRODUCTION</strong></p>
+    </div>
+
+    <p>La famille constitue le premier lieu de socialisation de l'individu. C'est en son sein que l'enfant acquiert les bases de son identité sociale, intériorise les premières normes et valeurs, et développe les dispositions qui orienteront ses pratiques tout au long de sa vie. Cette <mark>transmission familiale</mark> est un processus complexe qui opère à la fois de manière consciente et inconsciente, explicite et implicite. Quels types de contenus et de dispositions les parents transmettent-ils à leurs enfants ? Pour répondre à cette question, nous examinerons d'abord la transmission explicite de normes, valeurs et savoirs, puis la transmission implicite de l'habitus et des dispositions incorporées, et enfin la transmission du genre et des rapports sociaux.</p>
+
+    <div class="callout points">
+      <p><strong>I. LA TRANSMISSION EXPLICITE : NORMES, VALEURS ET SAVOIRS</strong></p>
+    </div>
+
+    <p>Une partie de la transmission familiale se fait de manière <strong>volontaire et consciente</strong> de la part des parents. <span class="auteur">Muriel Darmon (2006)</span> parle à ce propos d'<strong>« inculcation »</strong> pour désigner les efforts délibérés des parents pour transmettre certains contenus à leurs enfants.</p>
+
+    <h4>A) Les normes de comportement</h4>
+
+    <p>Les parents transmettent explicitement un ensemble de <mark>normes</mark> régissant les comportements quotidiens :</p>
+
+    <ul>
+      <li><strong>Les règles de politesse :</strong> dire bonjour, merci, s'il vous plaît, vouvoyer les adultes</li>
+      <li><strong>Les manières de table :</strong> façon de manger, de se tenir, d'utiliser les couverts</li>
+      <li><strong>Les règles d'hygiène :</strong> propreté corporelle, rangement, ordre domestique</li>
+      <li><strong>Le rapport au corps :</strong> postures, tenue vestimentaire, expression des émotions</li>
+      <li><strong>Les règles de vie en société :</strong> respect d'autrui, partage, comportement en public</li>
+    </ul>
+
+    <p>Ces normes sont inculquées par des <strong>rappels verbaux</strong> (« dis merci », « tiens-toi droit »), des <strong>sanctions</strong> (punitions, réprimandes) et des <strong>récompenses</strong> (félicitations, encouragements).</p>
+
+    <h4>B) Les valeurs morales et les croyances</h4>
+
+    <p>Les parents transmettent également des <mark>valeurs</mark> qui orientent la vision du monde de l'enfant :</p>
+
+    <ul>
+      <li><strong>Valeurs morales :</strong> honnêteté, respect, solidarité, justice, effort, travail</li>
+      <li><strong>Croyances religieuses :</strong> pratiques cultuelles, éducation religieuse</li>
+      <li><strong>Convictions politiques :</strong> <span class="auteur">Anne Muxel (2001)</span> a montré que la famille joue un rôle central dans la transmission des orientations politiques, même si cette transmission n'est jamais totale</li>
+      <li><strong>Rapport à l'école et au savoir :</strong> importance accordée aux études, valorisation de la réussite scolaire</li>
+    </ul>
+
+    <h4>C) Les savoirs et savoir-faire</h4>
+
+    <p>La famille transmet également des <strong>savoirs explicites</strong> :</p>
+
+    <ul>
+      <li><strong>La langue :</strong> vocabulaire, syntaxe, registres de langue</li>
+      <li><strong>Des connaissances pratiques :</strong> savoir nager, faire du vélo, cuisiner, bricoler</li>
+      <li><strong>Des connaissances scolaires :</strong> aide aux devoirs, révisions, lecture partagée</li>
+      <li><strong>Des compétences culturelles :</strong> jouer d'un instrument, pratiques sportives ou artistiques</li>
+    </ul>
+
+    <div class="callout ex">
+      <p><strong>II. LA TRANSMISSION IMPLICITE : HABITUS ET DISPOSITIONS INCORPORÉES</strong></p>
+    </div>
+
+    <p>Mais une grande partie de la transmission familiale échappe à la conscience des parents et des enfants. Elle opère par <strong>imprégnation</strong>, par le simple fait de vivre ensemble au quotidien. C'est ce que <span class="auteur">Pierre Bourdieu (1980)</span> appelle la transmission de l'<mark>habitus</mark>.</p>
+
+    <h4>A) Le concept d'habitus</h4>
+
+    <p>L'<strong>habitus</strong> désigne le système de <strong>dispositions durables et transposables</strong> acquises par l'individu au cours de sa socialisation. C'est « l'histoire faite corps », un ensemble de schèmes de perception, d'appréciation et d'action qui fonctionnent de manière <strong>inconsciente</strong> et orientent les pratiques sans que l'individu en ait conscience.</p>
+
+    <p>L'habitus acquis dans la famille constitue l'<strong>habitus primaire</strong>, le socle sur lequel viendront se greffer les socialisations ultérieures (école, travail, etc.). Il est particulièrement résistant au changement car acquis précocement et de manière non réflexive.</p>
+
+    <h4>B) Les dispositions incorporées</h4>
+
+    <p>La transmission implicite concerne de nombreuses dimensions :</p>
+
+    <p><strong>1. Le rapport au langage :</strong></p>
+    <p>Au-delà du vocabulaire explicitement enseigné, l'enfant intériorise un <strong>rapport au langage</strong> : aisance à prendre la parole, capacité d'abstraction, registres utilisés. Comme l'a montré <span class="auteur">Basil Bernstein (1975)</span>, les familles des classes moyennes et supérieures transmettent un « code élaboré » caractérisé par l'explicitation et l'abstraction, tandis que les familles populaires transmettent un « code restreint » plus implicite et contextualisé.</p>
+
+    <p><strong>2. Le rapport au temps :</strong></p>
+    <p><span class="auteur">Richard Hoggart (1957)</span> a montré que les classes populaires développent un rapport au temps centré sur le présent (« vivre au jour le jour »), tandis que les classes moyennes et supérieures valorisent la <strong>projection dans l'avenir</strong> et la capacité à différer les gratifications. Ce rapport au temps a des conséquences directes sur l'investissement scolaire, qui suppose de sacrifier des satisfactions immédiates pour des bénéfices futurs.</p>
+
+    <p><strong>3. Le rapport au corps :</strong></p>
+    <p>Les dispositions corporelles sont également transmises : manières de se tenir, de marcher, de manger, de s'habiller. <span class="auteur">Bourdieu (1979)</span> parle d'<strong>« hexis corporelle »</strong> pour désigner cet ensemble de dispositions physiques socialement marquées. Le corps devient ainsi un marqueur social.</p>
+
+    <p><strong>4. Les goûts et préférences :</strong></p>
+    <p>Les goûts en matière de nourriture, de musique, de vêtements, de loisirs sont largement transmis par la famille. Bourdieu montre dans <em>La Distinction</em> que ces goûts sont socialement différenciés et hiérarchisés : les goûts des classes dominantes sont considérés comme « légitimes » tandis que ceux des classes populaires sont dévalorisés.</p>
+
+    <p><strong>5. Les aspirations :</strong></p>
+    <p>Les familles transmettent également des <strong>aspirations</strong>, c'est-à-dire des projections sur l'avenir de l'enfant. <span class="auteur">Raymond Boudon (1973)</span> a montré que ces aspirations varient selon les milieux sociaux : les familles populaires ont des aspirations scolaires plus modestes, non par manque d'ambition mais par un calcul réaliste des chances de réussite compte tenu de leur position sociale.</p>
+
+    <div class="callout warn-box">
+      <p><strong>III. LA TRANSMISSION DU GENRE ET DES RAPPORTS SOCIAUX</strong></p>
+    </div>
+
+    <h4>A) La socialisation de genre</h4>
+
+    <p>La famille est un lieu central de la <mark>socialisation de genre</mark>, c'est-à-dire de l'apprentissage des rôles sociaux associés au masculin et au féminin. <span class="auteur">Anne Dafflon Novelle (2006)</span> et <span class="auteur">Christine Détrez (2015)</span> ont montré comment, dès la petite enfance, les parents traitent différemment filles et garçons :</p>
+
+    <ul>
+      <li><strong>Choix des jouets :</strong> poupées, dînettes pour les filles vs voitures, jeux de construction pour les garçons</li>
+      <li><strong>Vêtements et couleurs :</strong> rose pour les filles, bleu pour les garçons</li>
+      <li><strong>Comportements encouragés :</strong> calme, attention à l'apparence, soin pour les filles vs activité physique, prise de risques pour les garçons</li>
+      <li><strong>Tâches domestiques :</strong> les filles sont davantage sollicitées pour participer aux tâches ménagères</li>
+      <li><strong>Attentes scolaires :</strong> orientation vers des filières différentes (littéraires vs scientifiques)</li>
+    </ul>
+
+    <p><span class="auteur">Elena Belotti (1974)</span> a montré dans <em>Du côté des petites filles</em> que cette socialisation genrée commence dès la naissance et se poursuit tout au long de l'enfance, construisant des dispositions durables.</p>
+
+    <h4>B) La transmission des rapports de classe</h4>
+
+    <p>La famille transmet également une <strong>position dans l'espace social</strong> et un rapport aux autres classes. <span class="auteur">Bourdieu (1979)</span> montre que les familles transmettent non seulement des capitaux (économique, culturel, social) mais aussi un <strong>« sens de sa place »</strong> : la conscience de ce qui est ou n'est pas « pour nous », les ambitions « raisonnables » compte tenu de sa position sociale.</p>
+
+    <p>Cette transmission contribue à l'<strong>auto-élimination</strong> des classes populaires des filières les plus prestigieuses : les aspirations sont ajustées aux chances objectives de réussite, ce qui limite les ambitions scolaires.</p>
+
+    <h4>C) La transmission du capital social</h4>
+
+    <p>Enfin, les familles transmettent un <mark>capital social</mark>, c'est-à-dire un réseau de relations sociales mobilisables. Les enfants des classes supérieures héritent d'un réseau relationnel plus étendu et mieux positionné, qui pourra être mobilisé pour l'orientation scolaire, les stages, l'insertion professionnelle.</p>
+
+    <div class="callout">
+      <p><strong>CONCLUSION</strong></p>
+    </div>
+
+    <p>En conclusion, les parents transmettent à leurs enfants une grande diversité de contenus et de dispositions. Cette transmission opère à deux niveaux : une <strong>transmission explicite</strong> de normes, valeurs et savoirs, par l'inculcation consciente et volontaire ; et une <strong>transmission implicite</strong> de l'habitus et des dispositions incorporées, par l'imprégnation quotidienne. Au-delà de ces contenus, la famille transmet également le <strong>genre</strong> (les rôles sociaux associés au masculin et au féminin), une <strong>position sociale</strong> (le sens de sa place) et un <strong>capital social</strong> (un réseau de relations). Cette transmission est socialement différenciée : selon leur milieu social, les familles ne transmettent pas les mêmes contenus ni les mêmes dispositions, ce qui contribue à la reproduction des inégalités. Comme le résume Bourdieu, l'école sanctionne des différences qui lui préexistent et qu'elle n'a pas créées : c'est dans la famille que se constituent les dispositions inégalement valorisées par l'institution scolaire.</p>
+
+    <div class="callout danger">
+      <p><strong>📚 Auteurs à retenir :</strong></p>
+      <ul>
+        <li><strong>Pierre Bourdieu (1979, 1980)</strong> — Habitus, capital culturel, hexis corporelle</li>
+        <li><strong>Muriel Darmon (2006)</strong> — La socialisation, inculcation</li>
+        <li><strong>Basil Bernstein (1975)</strong> — Codes linguistiques</li>
+        <li><strong>Raymond Boudon (1973)</strong> — Aspirations différenciées</li>
+        <li><strong>Richard Hoggart (1957)</strong> — La culture du pauvre, rapport au temps</li>
+        <li><strong>Anne Dafflon Novelle (2006)</strong> — Socialisation de genre</li>
+        <li><strong>Elena Belotti (1974)</strong> — Du côté des petites filles</li>
+        <li><strong>Anne Muxel (2001)</strong> — Transmission politique</li>
+      </ul>
+    </div>
+
+    <h3>📊 Tableau récapitulatif des types de transmission</h3>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Mode</th>
+          <th>Contenus</th>
+          <th>Exemples</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Transmission explicite</strong></td>
+          <td>Inculcation consciente, verbale</td>
+          <td>Normes, valeurs, savoirs</td>
+          <td>Politesse, morale, aide aux devoirs</td>
+        </tr>
+        <tr>
+          <td><strong>Transmission implicite</strong></td>
+          <td>Imprégnation inconsciente</td>
+          <td>Habitus, dispositions incorporées</td>
+          <td>Rapport au langage, au temps, au corps, goûts</td>
+        </tr>
+        <tr>
+          <td><strong>Transmission du genre</strong></td>
+          <td>Explicite et implicite</td>
+          <td>Rôles masculins/féminins</td>
+          <td>Jouets, comportements, tâches domestiques</td>
+        </tr>
+        <tr>
+          <td><strong>Transmission de position</strong></td>
+          <td>Implicite</td>
+          <td>Sens de sa place, aspirations</td>
+          <td>Ambitions « raisonnables », auto-élimination</td>
+        </tr>
+        <tr>
+          <td><strong>Transmission du capital social</strong></td>
+          <td>Pratique</td>
+          <td>Réseau de relations</td>
+          <td>Contacts, recommandations, « piston »</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- QUESTION 3 -->
+  <section class="card question-card" id="q3">
+    <div class="copybar"><button class="btn ghost" onclick="copySection('#q3')">📋 Copier</button></div>
+    
+    <div class="question-title">
+      <span class="emoji">❓</span>
+      Quelles sont les théories macrosociologiques qui abordent la question de la socialisation scolaire ?
+    </div>
+
+    <div class="plan-box">
+      <h4>📋 Plan suggéré</h4>
+      <ol>
+        <li><strong>Introduction :</strong> L'école comme instance de socialisation</li>
+        <li><strong>I.</strong> La théorie fonctionnaliste : l'école comme intégration sociale (Durkheim, Parsons)</li>
+        <li><strong>II.</strong> La théorie de la reproduction : l'école comme reproduction des inégalités (Bourdieu)</li>
+        <li><strong>III.</strong> Les approches critiques et interactionnistes</li>
+        <li><strong>Conclusion :</strong> Complémentarité des approches</li>
+      </ol>
+    </div>
+
+    <h3>📝 Réponse rédigée</h3>
+
+    <div class="callout ok">
+      <p><strong>INTRODUCTION</strong></p>
+    </div>
+
+    <p>L'école n'est pas seulement un lieu d'acquisition de savoirs et de compétences. Elle constitue également une instance majeure de <mark>socialisation</mark>, c'est-à-dire un lieu où les individus intériorisent des normes, des valeurs et des manières de penser et d'agir. La sociologie de l'éducation a développé plusieurs théories macrosociologiques pour analyser cette fonction de socialisation de l'école. Ces théories proposent des visions différentes, voire opposées, du rôle de l'école dans la société. Quelles sont ces théories et comment conçoivent-elles la socialisation scolaire ? Nous examinerons successivement la théorie fonctionnaliste, la théorie de la reproduction, puis les approches critiques et interactionnistes.</p>
+
+    <div class="callout points">
+      <p><strong>I. LA THÉORIE FONCTIONNALISTE : L'ÉCOLE COMME INTÉGRATION SOCIALE</strong></p>
+    </div>
+
+    <p>La théorie fonctionnaliste conçoit la société comme un organisme dont chaque institution remplit une <strong>fonction</strong> nécessaire au maintien de l'ensemble. Dans cette perspective, l'école a pour fonction d'assurer l'<strong>intégration sociale</strong> et la <strong>cohésion</strong> de la société.</p>
+
+    <h4>A) Émile Durkheim : l'école comme fabrique du lien social</h4>
+
+    <p><span class="auteur">Émile Durkheim (1922)</span>, dans <em>Éducation et sociologie</em>, définit l'éducation comme la <mark>« socialisation méthodique de la jeune génération »</mark>. Pour Durkheim, l'école a une fonction essentielle :</p>
+
+    <ul>
+      <li><strong>Transmettre une culture commune :</strong> des savoirs, des valeurs et des normes partagés par tous les membres de la société</li>
+      <li><strong>Former des citoyens :</strong> inculquer l'attachement à la nation, aux institutions républicaines, aux valeurs de la démocratie</li>
+      <li><strong>Créer du lien social :</strong> fabriquer une <strong>« conscience collective »</strong> qui transcende les différences individuelles et sociales</li>
+      <li><strong>Moraliser les individus :</strong> inculquer le sens du devoir, le respect des règles, l'esprit de discipline</li>
+    </ul>
+
+    <p>Pour Durkheim, l'école est donc un instrument d'<strong>homogénéisation sociale</strong> : elle doit produire des individus suffisamment semblables pour pouvoir vivre ensemble. C'est une vision <strong>consensualiste</strong> de l'école comme facteur d'intégration.</p>
+
+    <h4>B) Talcott Parsons : l'école comme instance de sélection méritocratique</h4>
+
+    <p><span class="auteur">Talcott Parsons (1959)</span>, sociologue américain, prolonge l'analyse fonctionnaliste. Pour lui, l'école remplit deux fonctions principales :</p>
+
+    <ul>
+      <li><strong>La socialisation :</strong> transmettre les valeurs communes de la société américaine (réussite individuelle, égalité des chances, compétition)</li>
+      <li><strong>La sélection :</strong> trier les individus selon leur mérite pour les orienter vers les positions sociales correspondant à leurs compétences</li>
+    </ul>
+
+    <p>Parsons considère que l'école réalise une <strong>allocation des individus aux positions sociales</strong> sur la base de critères <strong>universalistes</strong> (le mérite, les performances) et non <strong>particularistes</strong> (la naissance, les relations). L'école est ainsi un instrument de <strong>mobilité sociale</strong> et de <strong>justice méritocratique</strong>.</p>
+
+    <div class="callout ex">
+      <p><strong>II. LA THÉORIE DE LA REPRODUCTION : L'ÉCOLE COMME REPRODUCTION DES INÉGALITÉS</strong></p>
+    </div>
+
+    <p>À partir des années 1960-1970, des sociologues développent une vision critique de l'école. Loin d'être un facteur d'intégration et de justice, l'école serait un instrument de <strong>reproduction des inégalités sociales</strong>.</p>
+
+    <h4>A) Bourdieu et Passeron : la reproduction culturelle</h4>
+
+    <p><span class="auteur">Pierre Bourdieu et Jean-Claude Passeron (1964, 1970)</span> développent la théorie de la <strong>reproduction</strong> dans <em>Les Héritiers</em> et <em>La Reproduction</em>. Selon eux :</p>
+
+    <ul>
+      <li>L'école ne transmet pas une culture universelle et neutre, mais un <strong>« arbitraire culturel »</strong> : la culture des classes dominantes</li>
+      <li>Elle impose cet arbitraire par la <strong>« violence symbolique »</strong> : cette imposition est méconnue comme telle, elle est perçue comme légitime et naturelle</li>
+      <li>Elle convertit ainsi les inégalités sociales (de capital culturel) en inégalités scolaires, tout en les <strong>légitimant</strong> par l'idéologie du mérite</li>
+      <li>Les enfants des classes dominantes réussissent non parce qu'ils sont plus intelligents ou travailleurs, mais parce qu'ils ont hérité d'un <strong>capital culturel</strong> conforme aux attentes de l'école</li>
+    </ul>
+
+    <p>La socialisation scolaire est donc, dans cette perspective, une <strong>socialisation de classe</strong> : elle inculque la culture dominante à tous, mais seuls ceux qui l'ont déjà héritée de leur famille peuvent vraiment se l'approprier.</p>
+
+    <h4>B) Baudelot et Establet : les deux réseaux de scolarisation</h4>
+
+    <p><span class="auteur">Christian Baudelot et Roger Establet (1971)</span>, dans <em>L'école capitaliste en France</em>, développent une approche marxiste de l'école. Ils montrent que l'école fonctionne selon <strong>deux réseaux</strong> séparés :</p>
+
+    <ul>
+      <li><strong>Le réseau primaire-professionnel (PP) :</strong> destiné aux enfants des classes populaires, il forme les futurs ouvriers et employés à la soumission et à l'exécution</li>
+      <li><strong>Le réseau secondaire-supérieur (SS) :</strong> destiné aux enfants des classes dominantes, il forme les futurs cadres et dirigeants à l'initiative et au commandement</li>
+    </ul>
+
+    <p>L'école ne socialise donc pas tous les enfants de la même manière : elle <strong>différencie</strong> la socialisation selon l'origine sociale pour préparer chacun à la place qu'il occupera dans la division du travail.</p>
+
+    <h4>C) Althusser : l'école comme Appareil Idéologique d'État</h4>
+
+    <p><span class="auteur">Louis Althusser (1970)</span> qualifie l'école d'<strong>« Appareil Idéologique d'État » (AIE)</strong>. Sa fonction est d'assurer la <strong>reproduction des rapports de production</strong> capitalistes en inculquant l'idéologie dominante. L'école apprend aux futurs travailleurs à se soumettre à l'ordre établi tout en leur faisant croire que cet ordre est juste et naturel.</p>
+
+    <div class="callout warn-box">
+      <p><strong>III. LES APPROCHES CRITIQUES ET INTERACTIONNISTES</strong></p>
+    </div>
+
+    <p>D'autres approches ont nuancé ou complété ces théories macrosociologiques en s'intéressant davantage aux interactions concrètes dans l'école.</p>
+
+    <h4>A) L'interactionnisme symbolique : le « curriculum caché »</h4>
+
+    <p><span class="auteur">Philip Jackson (1968)</span> a développé le concept de <mark>« curriculum caché »</mark> (hidden curriculum) pour désigner l'ensemble des apprentissages implicites réalisés à l'école, au-delà du curriculum officiel :</p>
+
+    <ul>
+      <li>Apprendre à attendre, à lever la main, à demander la permission</li>
+      <li>Apprendre à être évalué, classé, comparé aux autres</li>
+      <li>Apprendre à se conformer aux attentes de l'institution</li>
+      <li>Apprendre la compétition et l'individualisme</li>
+    </ul>
+
+    <p><span class="auteur">Philippe Perrenoud (1993)</span> a prolongé ces analyses en montrant comment le curriculum caché socialise les élèves à leur insu, leur inculquant des dispositions (docilité, patience, acceptation de l'évaluation) nécessaires à leur future insertion dans le monde du travail.</p>
+
+    <h4>B) Les Cultural Studies : la résistance des dominés</h4>
+
+    <p><span class="auteur">Paul Willis (1977)</span>, dans <em>Learning to Labour</em>, montre que la socialisation scolaire ne se fait pas sans résistance. Il étudie un groupe de jeunes garçons de la classe ouvrière anglaise (« the lads ») qui développent une <strong>culture anti-école</strong> :</p>
+
+    <ul>
+      <li>Ils rejettent l'autorité scolaire et les valeurs de l'école</li>
+      <li>Ils valorisent la virilité, le travail manuel, la « débrouille »</li>
+      <li>Ils se construisent une identité en opposition à l'institution</li>
+    </ul>
+
+    <p>Paradoxalement, cette résistance les conduit à accepter leur destin de travailleurs manuels : en rejetant l'école, ils se ferment les voies de la mobilité sociale. La reproduction sociale s'opère donc avec la <strong>participation active</strong> des dominés.</p>
+
+    <h4>C) Les théories de l'expérience scolaire</h4>
+
+    <p><span class="auteur">François Dubet (1994)</span>, dans <em>Sociologie de l'expérience</em>, propose de dépasser l'opposition entre fonctionnalisme et théories de la reproduction. Il montre que l'<strong>expérience scolaire</strong> des élèves se construit à l'articulation de trois logiques :</p>
+
+    <ul>
+      <li><strong>L'intégration :</strong> appartenir à l'école, s'identifier à son rôle d'élève</li>
+      <li><strong>La stratégie :</strong> utiliser l'école pour atteindre ses objectifs</li>
+      <li><strong>La subjectivation :</strong> se construire comme sujet autonome, parfois en opposition à l'institution</li>
+    </ul>
+
+    <p>L'élève n'est donc ni totalement déterminé par l'institution ni totalement libre : il construit son expérience dans une tension entre ces différentes logiques.</p>
+
+    <div class="callout">
+      <p><strong>CONCLUSION</strong></p>
+    </div>
+
+    <p>En conclusion, plusieurs théories macrosociologiques abordent la question de la socialisation scolaire avec des perspectives différentes. Le <strong>fonctionnalisme</strong> (Durkheim, Parsons) voit dans l'école un instrument d'intégration sociale, de transmission d'une culture commune et de sélection méritocratique. Les <strong>théories de la reproduction</strong> (Bourdieu, Baudelot et Establet, Althusser) dénoncent au contraire l'école comme un instrument de reproduction des inégalités sociales et d'imposition de la culture dominante. Les <strong>approches interactionnistes et critiques</strong> (curriculum caché, résistance des dominés, expérience scolaire) ont nuancé ces analyses en montrant que la socialisation scolaire est un processus complexe, qui ne se réduit ni à une intégration harmonieuse ni à une reproduction mécanique. Ces différentes théories ne sont pas nécessairement incompatibles : elles éclairent des dimensions différentes d'un même phénomène complexe.</p>
+
+    <div class="callout danger">
+      <p><strong>📚 Auteurs à retenir :</strong></p>
+      <ul>
+        <li><strong>Émile Durkheim (1922)</strong> — Éducation et sociologie, socialisation méthodique</li>
+        <li><strong>Talcott Parsons (1959)</strong> — Fonction de sélection, méritocratie</li>
+        <li><strong>Bourdieu & Passeron (1970)</strong> — Reproduction, violence symbolique</li>
+        <li><strong>Baudelot & Establet (1971)</strong> — Deux réseaux de scolarisation</li>
+        <li><strong>Louis Althusser (1970)</strong> — Appareils Idéologiques d'État</li>
+        <li><strong>Philip Jackson (1968) / Perrenoud (1993)</strong> — Curriculum caché</li>
+        <li><strong>Paul Willis (1977)</strong> — Culture anti-école, résistance</li>
+        <li><strong>François Dubet (1994)</strong> — Expérience scolaire</li>
+      </ul>
+    </div>
+
+    <h3>📊 Tableau comparatif des théories</h3>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Théorie</th>
+          <th>Auteurs</th>
+          <th>Vision de l'école</th>
+          <th>Fonction de socialisation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Fonctionnalisme</strong></td>
+          <td>Durkheim, Parsons</td>
+          <td>Positive : intégration, méritocratie</td>
+          <td>Transmettre culture commune, sélectionner selon le mérite</td>
+        </tr>
+        <tr>
+          <td><strong>Reproduction culturelle</strong></td>
+          <td>Bourdieu, Passeron</td>
+          <td>Critique : reproduction des inégalités</td>
+          <td>Imposer la culture dominante, légitimer les hiérarchies</td>
+        </tr>
+        <tr>
+          <td><strong>Marxisme</strong></td>
+          <td>Baudelot, Establet, Althusser</td>
+          <td>Critique : appareil au service du capital</td>
+          <td>Former des travailleurs soumis, reproduire les rapports de classe</td>
+        </tr>
+        <tr>
+          <td><strong>Interactionnisme</strong></td>
+          <td>Jackson, Perrenoud</td>
+          <td>Nuancée : curriculum caché</td>
+          <td>Apprentissages implicites (docilité, acceptation de l'évaluation)</td>
+        </tr>
+        <tr>
+          <td><strong>Cultural Studies</strong></td>
+          <td>Willis</td>
+          <td>Dialectique : reproduction + résistance</td>
+          <td>Résistance des dominés qui participe paradoxalement à la reproduction</td>
+        </tr>
+        <tr>
+          <td><strong>Expérience scolaire</strong></td>
+          <td>Dubet</td>
+          <td>Complexe : trois logiques en tension</td>
+          <td>Construction d'une expérience entre intégration, stratégie, subjectivation</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- QUESTION 4 -->
+  <section class="card question-card" id="q4">
+    <div class="copybar"><button class="btn ghost" onclick="copySection('#q4')">📋 Copier</button></div>
+    
+    <div class="question-title">
+      <span class="emoji">❓</span>
+      Comment le rapport des élèves à l'institution scolaire varie-t-il selon le niveau d'enseignement ?
+    </div>
+
+    <div class="plan-box">
+      <h4>📋 Plan suggéré</h4>
+      <ol>
+        <li><strong>Introduction :</strong> Un rapport évolutif à l'école</li>
+        <li><strong>I.</strong> L'école primaire : un rapport d'adhésion globale</li>
+        <li><strong>II.</strong> Le collège : la mise à l'épreuve du rapport à l'école</li>
+        <li><strong>III.</strong> Le lycée : diversification des rapports selon les filières</li>
+        <li><strong>IV.</strong> L'enseignement supérieur : autonomie et affiliation</li>
+        <li><strong>Conclusion :</strong> Une évolution marquée par l'origine sociale</li>
+      </ol>
+    </div>
+
+    <h3>📝 Réponse rédigée</h3>
+
+    <div class="callout ok">
+      <p><strong>INTRODUCTION</strong></p>
+    </div>
+
+    <p>Le rapport que les élèves entretiennent avec l'institution scolaire n'est pas figé. Il évolue au fil de la scolarité, en fonction des transformations du contexte scolaire (taille de l'établissement, nombre d'enseignants, attentes de l'institution) mais aussi du développement de l'élève lui-même. De l'école primaire à l'enseignement supérieur, le rapport à l'école se modifie considérablement. Comment varie-t-il selon le niveau d'enseignement ? Pour répondre à cette question, nous examinerons successivement le rapport à l'école à l'école primaire, au collège, au lycée et dans l'enseignement supérieur, en soulignant les ruptures et continuités entre ces niveaux.</p>
+
+    <div class="callout points">
+      <p><strong>I. L'ÉCOLE PRIMAIRE : UN RAPPORT D'ADHÉSION GLOBALE</strong></p>
+    </div>
+
+    <h4>A) Le « métier d'élève » : une notion centrale</h4>
+
+    <p><span class="auteur">Philippe Perrenoud (1994)</span> a développé le concept de <mark>« métier d'élève »</mark> pour désigner l'ensemble des savoirs, savoir-faire et savoir-être que l'enfant doit acquérir pour répondre aux attentes de l'institution scolaire. À l'école primaire, l'enfant apprend progressivement ce métier :</p>
+
+    <ul>
+      <li>Rester assis, écouter, lever la main pour parler</li>
+      <li>Répondre aux questions du maître, faire ses devoirs</li>
+      <li>Accepter d'être évalué, classé, noté</li>
+      <li>Distinguer le jeu du travail, le temps scolaire du temps libre</li>
+    </ul>
+
+    <h4>B) Un rapport généralement positif</h4>
+
+    <p>À l'école primaire, le rapport à l'école est généralement <strong>positif</strong> pour la majorité des élèves. Plusieurs facteurs l'expliquent :</p>
+
+    <ul>
+      <li><strong>Un enseignant unique :</strong> l'enfant noue une relation personnelle et affective avec son maître ou sa maîtresse</li>
+      <li><strong>Un groupe-classe stable :</strong> l'élève évolue avec les mêmes camarades toute l'année</li>
+      <li><strong>Des objectifs clairs :</strong> apprendre à lire, écrire, compter — des apprentissages fondamentaux dont l'utilité est évidente</li>
+      <li><strong>Une évaluation moins sélective :</strong> pas encore de redoublement massif ni d'orientation</li>
+    </ul>
+
+    <p><span class="auteur">Régine Sirota (1993)</span> a montré que les enfants adhèrent globalement à leur rôle d'élève à l'école primaire. Les difficultés, quand elles existent, ne remettent généralement pas en cause la légitimité de l'école.</p>
+
+    <h4>C) Des différences selon l'origine sociale</h4>
+
+    <p>Toutefois, le rapport à l'école primaire varie déjà selon l'origine sociale. <span class="auteur">Bernard Lahire (1995)</span> a montré que les enfants des classes populaires peuvent rencontrer des difficultés liées au décalage entre la culture familiale et la culture scolaire (rapport au langage, au temps, à l'autorité). Ces difficultés précoces peuvent annoncer des problèmes ultérieurs.</p>
+
+    <div class="callout ex">
+      <p><strong>II. LE COLLÈGE : LA MISE À L'ÉPREUVE DU RAPPORT À L'ÉCOLE</strong></p>
+    </div>
+
+    <h4>A) Une rupture institutionnelle</h4>
+
+    <p>Le passage au collège constitue une <strong>rupture importante</strong> dans la scolarité. L'élève doit s'adapter à un nouvel environnement très différent :</p>
+
+    <ul>
+      <li><strong>Multiplicité des enseignants :</strong> une dizaine de professeurs différents, chacun avec ses exigences</li>
+      <li><strong>Établissement plus grand :</strong> davantage d'élèves, anonymat relatif</li>
+      <li><strong>Organisation par disciplines :</strong> fragmentation des savoirs</li>
+      <li><strong>Évaluations plus nombreuses et compétitives :</strong> notes, classements, moyennes</li>
+      <li><strong>Autonomie accrue :</strong> l'élève doit s'organiser seul (agenda, devoirs)</li>
+    </ul>
+
+    <h4>B) L'émergence d'un rapport plus distancié</h4>
+
+    <p>Pour de nombreux élèves, le collège est le moment où le rapport à l'école devient plus <strong>problématique</strong>. <span class="auteur">François Dubet et Danilo Martuccelli (1996)</span> ont montré que le collège est un lieu de <strong>« mise à l'épreuve »</strong> de l'expérience scolaire :</p>
+
+    <ul>
+      <li><strong>Distanciation critique :</strong> l'adolescent questionne la légitimité de l'école, l'utilité des savoirs</li>
+      <li><strong>Importance du groupe de pairs :</strong> les relations avec les camarades deviennent centrales</li>
+      <li><strong>Construction identitaire :</strong> l'adolescent cherche à se définir, parfois en opposition à l'institution</li>
+      <li><strong>Rapport instrumental :</strong> l'école est vue comme un moyen (obtenir un diplôme) plus qu'une fin</li>
+    </ul>
+
+    <h4>C) La différenciation des rapports à l'école</h4>
+
+    <p>C'est au collège que les rapports à l'école se <strong>différencient fortement</strong> selon les élèves. <span class="auteur">Dubet (1991)</span> distingue plusieurs figures :</p>
+
+    <ul>
+      <li><strong>Les « bons élèves » :</strong> maintiennent un rapport d'adhésion, réussissent et trouvent du sens à l'école</li>
+      <li><strong>Les « élèves moyens » :</strong> rapport utilitariste, font le minimum pour passer</li>
+      <li><strong>Les « élèves en difficulté » :</strong> décrochage progressif, sentiment d'échec, rapport conflictuel</li>
+    </ul>
+
+    <p><span class="auteur">Paul Willis (1977)</span> a montré comment certains élèves des classes populaires développent une <strong>« culture anti-école »</strong> en opposition à l'institution et à ses valeurs.</p>
+
+    <div class="callout warn-box">
+      <p><strong>III. LE LYCÉE : DIVERSIFICATION DES RAPPORTS SELON LES FILIÈRES</strong></p>
+    </div>
+
+    <h4>A) L'orientation comme moment clé</h4>
+
+    <p>L'entrée au lycée est précédée d'une <strong>orientation</strong> qui détermine le type de lycée (général, technologique, professionnel) et de filière. Cette orientation a des effets majeurs sur le rapport à l'école :</p>
+
+    <ul>
+      <li><strong>Orientation choisie :</strong> sentiment de maîtrise de son parcours, motivation</li>
+      <li><strong>Orientation subie :</strong> sentiment d'échec, dévalorisation, rapport négatif</li>
+    </ul>
+
+    <p><span class="auteur">Stéphane Beaud (2002)</span> a montré que l'orientation vers les filières professionnelles est souvent vécue comme une <strong>relégation</strong> par les élèves des classes populaires, même quand elle leur permet d'acquérir une qualification.</p>
+
+    <h4>B) Lycée général : un rapport plus stratégique</h4>
+
+    <p>Dans les filières générales, le rapport à l'école devient plus <strong>stratégique</strong>. Les élèves sont davantage dans une logique de <strong>projet</strong> :</p>
+
+    <ul>
+      <li>Préparation du baccalauréat et des études supérieures</li>
+      <li>Choix des spécialités en fonction des débouchés</li>
+      <li>Calcul des notes, stratégies pour le dossier Parcoursup</li>
+      <li>Investissement variable selon l'importance perçue des matières</li>
+    </ul>
+
+    <p><span class="auteur">Marie Duru-Bellat (2002)</span> souligne que ce rapport stratégique est plus développé chez les élèves des classes moyennes et supérieures, mieux informés des enjeux de l'orientation.</p>
+
+    <h4>C) Lycée professionnel : entre désillusion et raccrochage</h4>
+
+    <p><span class="auteur">Aziz Jellab (2008)</span> a étudié le rapport à l'école des élèves de lycée professionnel. Il montre des trajectoires contrastées :</p>
+
+    <ul>
+      <li><strong>Certains élèves :</strong> vivent l'orientation comme un échec et restent dans un rapport négatif à l'école</li>
+      <li><strong>D'autres élèves :</strong> se « raccrochent » grâce à l'enseignement professionnel, plus concret et moins abstrait, et retrouvent du sens à leur scolarité</li>
+    </ul>
+
+    <p>Le lycée professionnel peut ainsi être un lieu de <strong>reconstruction d'un rapport positif à l'école</strong> pour des élèves qui avaient décroché au collège.</p>
+
+    <div class="callout">
+      <p><strong>IV. L'ENSEIGNEMENT SUPÉRIEUR : AUTONOMIE ET AFFILIATION</strong></p>
+    </div>
+
+    <h4>A) Une nouvelle rupture institutionnelle</h4>
+
+    <p>L'entrée dans l'enseignement supérieur constitue une nouvelle rupture majeure :</p>
+
+    <ul>
+      <li><strong>Autonomie accrue :</strong> l'étudiant est responsable de son organisation, pas de contrôle quotidien</li>
+      <li><strong>Moins d'encadrement :</strong> notamment à l'université (cours magistraux, anonymat)</li>
+      <li><strong>Nouveaux modes d'évaluation :</strong> examens terminaux plutôt que contrôle continu</li>
+      <li><strong>Nouveau statut social :</strong> passage de l'adolescence à l'âge adulte</li>
+    </ul>
+
+    <h4>B) Le processus d'affiliation</h4>
+
+    <p><span class="auteur">Alain Coulon (1997)</span> a analysé le processus d'<mark>« affiliation »</mark> qui permet aux étudiants de s'adapter à l'enseignement supérieur. Ce processus comprend trois temps :</p>
+
+    <ol>
+      <li><strong>Le temps de l'étrangeté :</strong> l'étudiant découvre un univers nouveau aux codes inconnus</li>
+      <li><strong>Le temps de l'apprentissage :</strong> il apprend progressivement les règles implicites et explicites</li>
+      <li><strong>Le temps de l'affiliation :</strong> il maîtrise les codes et devient un « membre compétent » de l'institution</li>
+    </ol>
+
+    <p>L'échec de ce processus d'affiliation explique une partie des abandons en première année d'université.</p>
+
+    <h4>C) Des rapports très différenciés selon les filières</h4>
+
+    <p>Le rapport à l'enseignement supérieur varie fortement selon les filières :</p>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Filière</th>
+          <th>Encadrement</th>
+          <th>Rapport à l'institution</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Classes préparatoires</strong></td>
+          <td>Très fort (internat, colles, devoirs)</td>
+          <td>Intense, compétitif, rapport quasi-scolaire</td>
+        </tr>
+        <tr>
+          <td><strong>Grandes écoles</strong></td>
+          <td>Fort</td>
+          <td>Sentiment d'appartenance à une élite</td>
+        </tr>
+        <tr>
+          <td><strong>IUT, ```html
+        <tr>
+          <td><strong>IUT, BTS</strong></td>
+          <td>Fort (proche du lycée)</td>
+          <td>Encadré, professionnalisant, rapport concret</td>
+        </tr>
+        <tr>
+          <td><strong>Université (licence)</strong></td>
+          <td>Faible</td>
+          <td>Autonome, risque d'isolement, affiliation difficile</td>
+        </tr>
+        <tr>
+          <td><strong>Master, Doctorat</strong></td>
+          <td>Variable</td>
+          <td>Spécialisé, rapport intellectuel au savoir</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p><span class="auteur">Mathias Millet (2003)</span> a montré que les étudiants des filières sélectives (classes préparatoires, médecine) développent un rapport <strong>« ascétique »</strong> au travail, fondé sur l'effort intense et le sacrifice, tandis que les étudiants de l'université développent des rapports plus variés, allant de l'investissement intellectuel au « tourisme universitaire ».</p>
+
+    <h4>D) L'influence persistante de l'origine sociale</h4>
+
+    <p>Le rapport à l'enseignement supérieur reste fortement marqué par l'origine sociale. <span class="auteur">Stéphane Beaud (2002)</span> a montré dans <em>80% au bac... et après ?</em> les difficultés spécifiques des « enfants de la démocratisation scolaire » issus des classes populaires :</p>
+
+    <ul>
+      <li><strong>Moindre maîtrise des codes implicites</strong> de l'université</li>
+      <li><strong>Orientation par défaut</strong> vers des filières peu sélectives et dévalorisées</li>
+      <li><strong>Difficultés d'affiliation</strong> : sentiment de ne pas être à sa place</li>
+      <li><strong>Contraintes matérielles</strong> : nécessité de travailler pendant les études</li>
+      <li><strong>Isolement social</strong> : moins de réseaux, moins de soutien familial</li>
+    </ul>
+
+    <div class="callout">
+      <p><strong>CONCLUSION</strong></p>
+    </div>
+
+    <p>En conclusion, le rapport des élèves à l'institution scolaire évolue considérablement selon le niveau d'enseignement. À l'<strong>école primaire</strong>, le rapport est généralement positif et marqué par l'apprentissage du « métier d'élève ». Le <strong>collège</strong> constitue une mise à l'épreuve où le rapport devient plus distancié et critique, et où les trajectoires commencent à se différencier fortement. Au <strong>lycée</strong>, le rapport se diversifie selon les filières : plus stratégique en filière générale, marqué par la relégation ou le raccrochage en filière professionnelle. Dans l'<strong>enseignement supérieur</strong>, l'enjeu est celui de l'affiliation à un univers nouveau caractérisé par l'autonomie, avec des rapports très contrastés selon les filières. Tout au long de ce parcours, l'origine sociale joue un rôle déterminant : les élèves des classes populaires sont plus susceptibles de développer un rapport distancié ou conflictuel à l'école, tandis que ceux des classes favorisées maintiennent plus facilement un rapport d'adhésion ou un rapport stratégique efficace.</p>
+
+    <div class="callout danger">
+      <p><strong>📚 Auteurs à retenir :</strong></p>
+      <ul>
+        <li><strong>Philippe Perrenoud (1994)</strong> — Métier d'élève</li>
+        <li><strong>Régine Sirota (1993)</strong> — L'élève à l'école primaire</li>
+        <li><strong>Bernard Lahire (1995)</strong> — Tableaux de familles</li>
+        <li><strong>François Dubet & Danilo Martuccelli (1996)</strong> — À l'école, expérience scolaire</li>
+        <li><strong>Paul Willis (1977)</strong> — Culture anti-école</li>
+        <li><strong>Stéphane Beaud (2002)</strong> — 80% au bac... et après ?</li>
+        <li><strong>Aziz Jellab (2008)</strong> — Sociologie du lycée professionnel</li>
+        <li><strong>Alain Coulon (1997)</strong> — Affiliation universitaire</li>
+        <li><strong>Mathias Millet (2003)</strong> — Travail étudiant</li>
+      </ul>
+    </div>
+
+    <h3>📊 Tableau récapitulatif : évolution du rapport à l'école</h3>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Niveau</th>
+          <th>Caractéristiques institutionnelles</th>
+          <th>Rapport dominant</th>
+          <th>Enjeux principaux</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>École primaire</strong></td>
+          <td>Enseignant unique, groupe stable, objectifs clairs</td>
+          <td>Adhésion globale, apprentissage du métier d'élève</td>
+          <td>Acquisition des fondamentaux, premiers écarts</td>
+        </tr>
+        <tr>
+          <td><strong>Collège</strong></td>
+          <td>Multiplicité des profs, établissement plus grand, disciplines</td>
+          <td>Mise à l'épreuve, distanciation, différenciation</td>
+          <td>Identité adolescente, groupe de pairs, premiers décrochages</td>
+        </tr>
+        <tr>
+          <td><strong>Lycée général</strong></td>
+          <td>Filières, spécialités, préparation au bac</td>
+          <td>Stratégique, orienté vers le projet</td>
+          <td>Orientation, Parcoursup, études supérieures</td>
+        </tr>
+        <tr>
+          <td><strong>Lycée professionnel</strong></td>
+          <td>Formation pratique, stages, insertion</td>
+          <td>Variable : relégation ou raccrochage</td>
+          <td>Reconstruction du sens, insertion professionnelle</td>
+        </tr>
+        <tr>
+          <td><strong>Enseignement supérieur</strong></td>
+          <td>Autonomie, encadrement variable selon filières</td>
+          <td>Affiliation, rapport intellectuel ou utilitariste</td>
+          <td>S'affilier, construire un projet, s'insérer</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- FICHES DE RÉVISION -->
+  <section class="card" id="fiches">
+    <h2>📇 Fiches de révision rapides</h2>
+
+    <h3>🔑 Concepts clés à maîtriser</h3>
+
+    <div class="callout points">
+      <p><strong>ÉDUCATION CONCERTÉE vs CROISSANCE NATURELLE (Lareau, 2003)</strong></p>
+      <ul>
+        <li><strong>Éducation concertée (classes sup.) :</strong> développement intensif, activités structurées, dialogue, intervention dans les institutions</li>
+        <li><strong>Croissance naturelle (classes pop.) :</strong> séparation adultes/enfants, temps libre, obéissance, distance aux institutions</li>
+      </ul>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>CODE ÉLABORÉ vs CODE RESTREINT (Bernstein, 1975)</strong></p>
+      <ul>
+        <li><strong>Code élaboré :</strong> vocabulaire riche, syntaxe complexe, langage explicite, abstraction</li>
+        <li><strong>Code restreint :</strong> vocabulaire limité, phrases simples, langage implicite, contextualisé</li>
+      </ul>
+    </div>
+
+    <div class="callout warn-box">
+      <p><strong>HABITUS (Bourdieu, 1980)</strong></p>
+      <p>Système de dispositions durables et transposables, acquises par socialisation. L'<strong>habitus primaire</strong> est constitué dans la famille, sert de socle aux socialisations ultérieures. « L'histoire faite corps ».</p>
+    </div>
+
+    <div class="callout danger">
+      <p><strong>CURRICULUM CACHÉ (Jackson, 1968 ; Perrenoud, 1993)</strong></p>
+      <p>Apprentissages implicites réalisés à l'école, au-delà du curriculum officiel : attendre, lever la main, être évalué, se conformer, accepter la compétition.</p>
+    </div>
+
+    <div class="callout ok">
+      <p><strong>MÉTIER D'ÉLÈVE (Perrenoud, 1994)</strong></p>
+      <p>Ensemble des savoirs, savoir-faire et savoir-être que l'enfant doit acquérir pour répondre aux attentes de l'institution scolaire : rester assis, écouter, faire ses devoirs, accepter l'évaluation.</p>
+    </div>
+
+    <div class="callout points">
+      <p><strong>AFFILIATION (Coulon, 1997)</strong></p>
+      <p>Processus d'adaptation à l'enseignement supérieur en trois temps :</p>
+      <ol>
+        <li><strong>Étrangeté :</strong> découverte d'un univers nouveau</li>
+        <li><strong>Apprentissage :</strong> des règles implicites et explicites</li>
+        <li><strong>Affiliation :</strong> maîtrise des codes, « membre compétent »</li>
+      </ol>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>SOCIALISATION PRIMAIRE / SECONDAIRE (Berger & Luckmann, 1966)</strong></p>
+      <ul>
+        <li><strong>Primaire :</strong> enfance, famille, autrui significatifs, structures fondamentales</li>
+        <li><strong>Secondaire :</strong> ultérieure, école, travail, pairs, sur base de la primaire</li>
+      </ul>
+    </div>
+
+    <h3>👤 Auteurs essentiels (récapitulatif)</h3>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Auteur</th>
+          <th>Date</th>
+          <th>Concept / Apport clé</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Annette Lareau</strong></td>
+          <td>2003</td>
+          <td>Éducation concertée vs croissance naturelle</td>
+        </tr>
+        <tr>
+          <td><strong>Basil Bernstein</strong></td>
+          <td>1975</td>
+          <td>Code élaboré vs code restreint</td>
+        </tr>
+        <tr>
+          <td><strong>Melvin Kohn</strong></td>
+          <td>1959, 1977</td>
+          <td>Valeurs éducatives selon position professionnelle</td>
+        </tr>
+        <tr>
+          <td><strong>Pierre Bourdieu</strong></td>
+          <td>1979, 1980</td>
+          <td>Habitus, capital culturel, reproduction</td>
+        </tr>
+        <tr>
+          <td><strong>Bourdieu & Passeron</strong></td>
+          <td>1970</td>
+          <td>La Reproduction, violence symbolique</td>
+        </tr>
+        <tr>
+          <td><strong>Émile Durkheim</strong></td>
+          <td>1922</td>
+          <td>Socialisation méthodique, éducation morale</td>
+        </tr>
+        <tr>
+          <td><strong>Talcott Parsons</strong></td>
+          <td>1959</td>
+          <td>Fonctionnalisme, sélection méritocratique</td>
+        </tr>
+        <tr>
+          <td><strong>Baudelot & Establet</strong></td>
+          <td>1971</td>
+          <td>Deux réseaux de scolarisation</td>
+        </tr>
+        <tr>
+          <td><strong>Paul Willis</strong></td>
+          <td>1977</td>
+          <td>Culture anti-école, résistance</td>
+        </tr>
+        <tr>
+          <td><strong>François Dubet</strong></td>
+          <td>1994, 1996</td>
+          <td>Expérience scolaire, trois logiques</td>
+        </tr>
+        <tr>
+          <td><strong>Philippe Perrenoud</strong></td>
+          <td>1993, 1994</td>
+          <td>Métier d'élève, curriculum caché</td>
+        </tr>
+        <tr>
+          <td><strong>Bernard Lahire</strong></td>
+          <td>1995</td>
+          <td>Tableaux de familles, configurations</td>
+        </tr>
+        <tr>
+          <td><strong>Muriel Darmon</strong></td>
+          <td>2006</td>
+          <td>La socialisation</td>
+        </tr>
+        <tr>
+          <td><strong>Alain Coulon</strong></td>
+          <td>1997</td>
+          <td>Affiliation universitaire</td>
+        </tr>
+        <tr>
+          <td><strong>Stéphane Beaud</strong></td>
+          <td>2002</td>
+          <td>80% au bac... et après ?</td>
+        </tr>
+        <tr>
+          <td><strong>Aziz Jellab</strong></td>
+          <td>2008</td>
+          <td>Lycée professionnel</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>🎯 Synthèse des 4 questions</h3>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Question</th>
+          <th>Thèmes clés</th>
+          <th>Auteurs incontournables</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Q1 : Styles éducatifs parentaux</strong></td>
+          <td>• Éducation concertée vs croissance naturelle<br>• Code élaboré vs restreint<br>• Valeurs autonomie vs obéissance<br>• Pratiques culturelles et suivi scolaire</td>
+          <td>Lareau (2003), Bernstein (1975), Kohn (1977), Bourdieu (1979), Lahire (1995)</td>
+        </tr>
+        <tr>
+          <td><strong>Q2 : Contenus et dispositions transmis</strong></td>
+          <td>• Transmission explicite (normes, valeurs, savoirs)<br>• Transmission implicite (habitus)<br>• Socialisation de genre<br>• Transmission de position sociale</td>
+          <td>Bourdieu (1980), Darmon (2006), Bernstein, Hoggart (1957), Dafflon Novelle (2006)</td>
+        </tr>
+        <tr>
+          <td><strong>Q3 : Théories de la socialisation scolaire</strong></td>
+          <td>• Fonctionnalisme (intégration)<br>• Reproduction (inégalités)<br>• Curriculum caché<br>• Résistance et expérience</td>
+          <td>Durkheim (1922), Parsons (1959), Bourdieu (1970), Baudelot (1971), Willis (1977), Dubet (1994)</td>
+        </tr>
+        <tr>
+          <td><strong>Q4 : Rapport à l'école selon le niveau</strong></td>
+          <td>• Primaire : adhésion, métier d'élève<br>• Collège : mise à l'épreuve<br>• Lycée : stratégie ou relégation<br>• Supérieur : affiliation</td>
+          <td>Perrenoud (1994), Dubet (1996), Willis, Beaud (2002), Jellab (2008), Coulon (1997)</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ASTUCES FINALES -->
+  <section class="card">
+    <h2>💡 Astuces de dernière minute</h2>
+
+    <div class="callout ok">
+      <p><strong>✅ Le jour de l'examen :</strong></p>
+      <ol>
+        <li><strong>Lisez les 3 questions</strong> avant de commencer</li>
+        <li><strong>Choisissez les 2</strong> sur lesquelles vous êtes le plus à l'aise</li>
+        <li><strong>15 min de brouillon</strong> par question : notez TOUT ce qui vous vient (auteurs, concepts, exemples)</li>
+        <li><strong>Organisez vos idées</strong> en plan (2-3 parties)</li>
+        <li><strong>Rédigez</strong> en suivant le plan</li>
+        <li><strong>Surveillez le temps</strong> : 45 min max par question !</li>
+      </ol>
+    </div>
+
+    <div class="callout warn-box">
+      <p><strong>📝 Formules pour citer les auteurs :</strong></p>
+      <ul>
+        <li>« Comme l'a montré <strong>Lareau (2003)</strong>... »</li>
+        <li>« Selon <strong>Bernstein (1975)</strong>... »</li>
+        <li>« Les travaux de <strong>Perrenoud (1994)</strong> ont mis en évidence... »</li>
+        <li>« Pour reprendre le concept d'<strong>habitus de Bourdieu (1980)</strong>... »</li>
+        <li>« <strong>Dubet et Martuccelli (1996)</strong> distinguent... »</li>
+        <li>« Le processus d'<strong>affiliation décrit par Coulon (1997)</strong>... »</li>
+      </ul>
+    </div>
+
+    <div class="callout danger">
+      <p><strong>⚠️ Rappel des erreurs à éviter :</strong></p>
+      <ul>
+        <li>❌ Ne pas faire de brouillon</li>
+        <li>❌ Oublier les dates des auteurs</li>
+        <li>❌ Répondre sans exemples concrets</li>
+        <li>❌ Faire une introduction sans annoncer le plan</li>
+        <li>❌ Oublier la conclusion</li>
+        <li>❌ Dépasser 45 min sur une question</li>
+      </ul>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>🔗 Liens entre les questions :</strong></p>
+      <p>Les 4 questions sont liées et les mêmes auteurs/concepts peuvent servir :</p>
+      <ul>
+        <li><strong>Bourdieu</strong> → Q1 (capital culturel), Q2 (habitus), Q3 (reproduction)</li>
+        <li><strong>Bernstein</strong> → Q1 (codes linguistiques), Q2 (transmission du langage)</li>
+        <li><strong>Lareau</strong> → Q1 (styles éducatifs), Q2 (transmission implicite)</li>
+        <li><strong>Perrenoud</strong> → Q3 (curriculum caché), Q4 (métier d'élève)</li>
+        <li><strong>Dubet</strong> → Q3 (expérience scolaire), Q4 (rapport au collège/lycée)</li>
+        <li><strong>Lahire</strong> → Q1 (configurations familiales), Q2 (transmission), Q4 (primaire)</li>
+      </ul>
+    </div>
+
+    <div class="callout points">
+      <p><strong>🧠 Moyens mnémotechniques :</strong></p>
+      <ul>
+        <li><strong>LAREAU = « LAd » (concertée) vs « GRowth » (naturelle)</strong></li>
+        <li><strong>BERNSTEIN = « É-laboré » vs « R-estreint »</strong></li>
+        <li><strong>COULON = 3 temps d'affiliation : <strong>É</strong>trangeté → <strong>A</strong>pprentissage → <strong>A</strong>ffiliation (EAA)</strong></li>
+        <li><strong>DUBET = 3 logiques : <strong>I</strong>ntégration, <strong>S</strong>tratégie, <strong>S</strong>ubjectivation (ISS)</strong></li>
+        <li><strong>Reproduction vs Fonctionnalisme = CONFLIT vs CONSENSUS</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <div class="card" style="text-align:center; background:linear-gradient(135deg, rgba(52,211,153,.1), rgba(122,162,255,.1))">
+    <h2 style="color:var(--ok)"> Bon courage pour l'examen !</h2>
+    <p>N'oubliez pas : <strong>brouillon → plan → rédaction</strong><br>
+    Et citez toujours les <strong>auteurs avec leurs dates</strong> !</p>
+    <p class="muted">45 minutes par question • Introduction + Développement + Conclusion</p>
+    <div style="margin-top:16px">
+      <span style="font-size:32px">📚</span>
+      <span style="font-size:32px">✍️</span>
+      <span style="font-size:32px">🎓</span>
+    </div>
+  </div>
+
+</div>
+
+<script>
+document.getElementById('toggleTheme').addEventListener('click', () => {
+  document.body.setAttribute('data-theme', 
+    document.body.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
+});
+
+document.getElementById('btnPrint').addEventListener('click', () => window.print());
+
+function copySection(selector) {
+  const el = document.querySelector(selector);
+  if (!el) return;
+  navigator.clipboard.writeText(el.innerText.trim()).then(() => {
+    const btn = el.querySelector('.copybar .btn');
+    if (btn) {
+      const originalText = btn.textContent;
+      btn.textContent = '✅ Copié !';
+      setTimeout(() => btn.textContent = originalText, 1500);
+    }
+  }).catch(err => {
+    console.error('Erreur de copie:', err);
+  });
+}
+
+// Smooth scroll pour les ancres
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  });
+});
+
+// Highlight la section active dans le sommaire au scroll
+const sections = document.querySelectorAll('section[id]');
+const tocLinks = document.querySelectorAll('.toc a');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop;
+    const sectionHeight = section.clientHeight;
+    if (scrollY >= sectionTop - 200) {
+      current = section.getAttribute('id');
+    }
+  });
+
+  tocLinks.forEach(link => {
+    link.style.background = '';
+    link.style.color = '';
+    if (link.getAttribute('href') === '#' + current) {
+      link.style.background = 'var(--link)';
+      link.style.color = '#fff';
+    }
+  });
+});
+</script>
+</body>
+</html>
